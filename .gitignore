@@ -1,0 +1,24 @@
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+id_rsa*
+*.pat
+secrets/
+**/credentials
+*secret*
+*token*
+!**/secret-patterns.md
+
+# Personal overlay never lives here
+profile/local/
+
+# OS / editor / cache
+.DS_Store
+*.swp
+.vscode/
+.idea/
+__pycache__/
+*.pyc
