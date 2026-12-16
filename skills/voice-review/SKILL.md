@@ -17,6 +17,8 @@ agent draft (facts, structure, links)
 curated draft
    │
    ▼  scripts/factcheck.py + agent read-through
+   │
+   ▼  grammar pass (agent, last)
 owner review → publish
 ~~~
 
@@ -38,7 +40,8 @@ About 1 to 2 minutes for 700 words. Run it in the background for long posts.
 3. Check every "I/me/my" means the owner. The agent is always named in the third person.
 4. Quotes stay verbatim. Write sections built around a direct quote yourself and keep them out of the voice pass.
 5. Keep the curator's wording otherwise. Fix facts only.
-6. Tell the owner what you fixed or reverted.
+6. **Grammar pass (required, last):** read the final text for grammar, spelling, punctuation, agreement, tense, missing or doubled words and misspelled product names. Fix them. Rules: `standards/writing.md` "Grammar".
+7. Tell the owner what you fixed or reverted, grammar fixes included.
 
 ## Rules
 - **One model, one run at a time.** Never load several large models back to back on a shared box. A bake-off that did this exhausted memory and crashed the host. The script sets `keep_alive: 5m` and a modest context.

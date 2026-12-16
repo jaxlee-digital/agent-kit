@@ -10,6 +10,13 @@ Applies to replies, docs, commit messages, posts. Everything.
 - **Headings say what the section is.** No cute headings.
 - **End when the content ends.** No summary paragraph, no moral.
 
+## Grammar (required)
+Grammar matters as much as voice. A casual voice is fine; errors are not.
+- **Correct grammar, spelling and punctuation** in everything published: subject-verb agreement, consistent tense, complete sentences, no missing or doubled words, correct homophones (its/it's, their/there, then/than).
+- **Product and proper names spelled the way their owners spell them** (CircuitPython, GitHub, PyPortal).
+- **Dictated wording:** keep the owner's words, but fix speech-to-text slips (wrong homophones, missing words, run-ons). Tell the owner what changed.
+- **Last step before review:** a full grammar read of the final text, after every other pass. Voice and fact passes can introduce errors.
+
 ## Who is speaking
 - **"I" is always the owner.** The agent is named in the third person ("Nova drafted this").
 - The agent's own words appear only as attributed quotes.
