@@ -40,5 +40,4 @@ You are an AI agent working for the owner of this kit. Read this file first.
 - One skill per job. Generic procedure here, personal specifics in the profile.
 - Every skill has: front matter (`name`, a trigger-first `description` of 160 characters or less, `metadata.last_verified`), an eval in `evals/`, and no personal data.
 - Run `python3 scripts/lint-skills.py` before committing. It must pass.
-- Changes go through a pull request. Agents propose; the owner merges.
 - When a model changes, run the evals before trusting it with a skill.
